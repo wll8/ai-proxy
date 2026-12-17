@@ -31,19 +31,20 @@
 
 <!-- LISTTOLLSTART -->
 
-| 站点名称    | 链接                                                                                      | 类型 | 备注 | 最后可用时间 |
-| :---------- | :---------------------------------------------------------------------------------------- | :--- | :--- | :----------- |
-| 88code      | [https://www.88code.org/register](https://www.88code.org/register?ref=XNAFCD)             | 收费 | ok   | -            |
-| nf.video    | [https://nf.video/DDyxY](https://nf.video/DDyxY)                                          | 收费 | ok   | -            |
-| siliconflow | [https://cloud.siliconflow.cn/i/91sM1ySA](https://cloud.siliconflow.cn/i/91sM1ySA)        | 收费 | ok   | -            |
-| openrouter  | [https://openrouter.ai/](https://openrouter.ai/)                                          | 收费 | ok   | -            |
-| aiporters   | [https://one-api.aiporters.com/register](https://one-api.aiporters.com/register?aff=K0Xr) | 收费 | -    | -            |
-| gpt.ge      | [https://api.gpt.ge/register](https://api.gpt.ge/register?aff=U2pT)                       | 收费 | -    | -            |
-| ygxz        | [https://one-api.ygxz.in/register](https://one-api.ygxz.in/register?aff=wAWB)             | 收费 | -    | -            |
-| xzbzq       | [https://chat-api.xzbzq.com/register](https://chat-api.xzbzq.com/register?aff=rUWR51452)  | 收费 | -    | -            |
-| privnode    | [https://privnode.com/register](https://privnode.com/register?aff=HBCC)                   | 收费 | -    | -            |
-| jeniya      | [https://jeniya.top/register](https://jeniya.top/register?aff=QhhP)                       | 收费 | -    | -            |
-| mnapi       | [https://www.mnapi.com/register](https://www.mnapi.com/register?aff=uwZY)                 | 收费 | -    | -            |
+| 站点名称             | 链接                                                                                      | 类型 | 备注                                                                                                                                            | 最后可用时间 |
+| :------------------- | :---------------------------------------------------------------------------------------- | :--- | :---------------------------------------------------------------------------------------------------------------------------------------------- | :----------- |
+| 88code               | [https://www.88code.org/register](https://www.88code.org/register?ref=XNAFCD)             | 收费 | ok                                                                                                                                              | -            |
+| nf.video             | [https://nf.video/DDyxY](https://nf.video/DDyxY)                                          | 收费 | ok                                                                                                                                              | -            |
+| siliconflow          | [https://cloud.siliconflow.cn/i/91sM1ySA](https://cloud.siliconflow.cn/i/91sM1ySA)        | 收费 | ok                                                                                                                                              | -            |
+| openrouter           | [https://openrouter.ai/](https://openrouter.ai/)                                          | 收费 | ok                                                                                                                                              | -            |
+| aiporters            | [https://one-api.aiporters.com/register](https://one-api.aiporters.com/register?aff=K0Xr) | 收费 | -                                                                                                                                               | -            |
+| gpt.ge               | [https://api.gpt.ge/register](https://api.gpt.ge/register?aff=U2pT)                       | 收费 | -                                                                                                                                               | -            |
+| ygxz                 | [https://one-api.ygxz.in/register](https://one-api.ygxz.in/register?aff=wAWB)             | 收费 | -                                                                                                                                               | -            |
+| xzbzq                | [https://chat-api.xzbzq.com/register](https://chat-api.xzbzq.com/register?aff=rUWR51452)  | 收费 | -                                                                                                                                               | -            |
+| privnode             | [https://privnode.com/register](https://privnode.com/register?aff=HBCC)                   | 收费 | -                                                                                                                                               | -            |
+| jeniya               | [https://jeniya.top/register](https://jeniya.top/register?aff=QhhP)                       | 收费 | -                                                                                                                                               | -            |
+| MiniMax Direct Relay | [https://relay.xawd.my.id/](https://relay.xawd.my.id/)                                    | 收费 | MiniMax 官方模型直供中转（自营账号池直连官方通道），OpenAI + Anthropic 双协议兼容，输出单价约为官方 list 的 0.30x–0.45x，支持中转站上游批量供货 | -            |
+| mnapi                | [https://www.mnapi.com/register](https://www.mnapi.com/register?aff=uwZY)                 | 收费 | -                                                                                                                                               | -            |
 
 
 <!-- LISTTOLLEND -->
